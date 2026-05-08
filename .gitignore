@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Images and large files
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+*.docx
+*.xml
+
+# Output directories
+cropped_boxes/
+output/
+
+# OS
+.DS_Store
+Thumbs.db
